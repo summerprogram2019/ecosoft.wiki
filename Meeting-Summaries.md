@@ -1,4 +1,4 @@
-# Team Communication
+# Meeting Summaries
 |date|Description|Evidence|  
 |----------|---------|----------|  
 |2019.06.25|Set up our team and identify our team leader.||  
