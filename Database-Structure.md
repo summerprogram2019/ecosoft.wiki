@@ -25,7 +25,7 @@ Stores information about the articles that may appear in user feeds. These are e
 | title | Text | Title of the article |
 | description | Text | Brief description of the article |
 | url | Text | Linking URL of the article |
-| date | Date | Date when the article was added to the feed |
+| date | Datetime | Date & time when the article was added to the feed |
 
 # Flowers
 Keeps track of what flowers users can purchase to add into their garden.
@@ -35,7 +35,7 @@ Keeps track of what flowers users can purchase to add into their garden.
 | id | Int | Auto-incremented unique ID for each flower |
 | name | Text | Pretty name of the flower |
 | price | Int | How much the flower costs to purchase |
-| instore | T/F | Whether or not the flower is currently in store |
+| instore | Bool | Whether or not the flower is currently in store |
 
 # Friends
 Keeps track of a friendship. This should be stored as a two-way relationship (eg. A is friends with B *and* B is friends with A)
@@ -78,7 +78,7 @@ Some privacy settings need to be stored in the cloud - this table keeps track of
 | --- | --- | --- |
 | uid | Int | UserID |
 | setting | Text | Name of the setting |
-| state | T/F | Whether the setting is enabled or disabled |
+| state | Bool | Whether the setting is enabled or disabled |
 
 # User Activities
 An important table that stores what activities a user has performed on a given day. Each activity is performed X number of times in a given day (eg. 100 steps, 100km travelled by public transport, 10 trees planted).
