@@ -1,0 +1,7 @@
+![](https://github.com/summerprogram2019/ecosoft/blob/UI-Mock/UI%20Mock/IMG_6457.jpg)
+![](https://github.com/summerprogram2019/ecosoft/blob/UI-Mock/UI%20Mock/IMG_6458.jpg)
+![](https://github.com/summerprogram2019/ecosoft/blob/UI-Mock/UI%20Mock/IMG_6459.jpg)
+![](https://github.com/summerprogram2019/ecosoft/blob/UI-Mock/UI%20Mock/IMG_6460.jpg)
+![](https://github.com/summerprogram2019/ecosoft/blob/UI-Mock/UI%20Mock/IMG_6462.jpg)
+![](https://github.com/summerprogram2019/ecosoft/blob/UI-Mock/UI%20Mock/IMG_6463.jpg)
+![](https://github.com/summerprogram2019/ecosoft/blob/UI-Mock/UI%20Mock/IMG_6465.jpg)
