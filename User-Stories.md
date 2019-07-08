@@ -27,8 +27,9 @@
   4. Goes to climate change rallies.
   5. Educates himself the import of carbon emission on climate charge.
 * Feels:
-  1. Concerned about environment. Interested in entertaining ways to grow as a person. Replacing cars and other of automotive with walking is a great way of reducing carbon emission.
-
+  1. Concerned about environment. 
+  2. Interested in entertaining ways to grow as a person. 
+  3. Replacing cars and other of automotive with walking is a great way of reducing carbon emission.
 ## Ben Dover
 * Title: Mr.
 * Role: QUT student
@@ -41,5 +42,22 @@
 * Tasks: Learn more about environmental activism and share resources.
 * Pain points: Fake news and being along.
 #### Empathy Map  
-* Being alone: 
+* Fears: 
+  1. Being along. 
+  2. Inaccurate information.
+  3. Being on the wrong of history.
+  4. Worries about his friends not liking him.
+* Thinks
+  1. Confused about future. 
+  2. Unsure about environment.
+  3. Wants to make new friends.
+  4. Wants to be the best person he can be.
+* Does
+  1. Actively social.
+  2. Shares content on social media.
+  3. Debates with friends regularly.
+* Feels
+  1. Enjoys playing games.
+  2. Lonely if not connected to social media.
+  3. Confidence.
   
