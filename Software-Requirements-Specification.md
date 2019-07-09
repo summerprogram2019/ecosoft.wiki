@@ -1,9 +1,11 @@
 # Risk Status
 See [Risk Status](https://github.com/summerprogram2019/ecosoft/wiki/Risk-Management) page.
 
-# [SRS Review Summary](https://github.com/summerprogram2019/ecosoft/wiki/SRS-Review-Summary)
+# SRS Review Summary
+See [SRS Review Summary](https://github.com/summerprogram2019/ecosoft/wiki/SRS-Review-Summary) page.
 
-# [Project Overview](https://github.com/summerprogram2019/ecosoft/wiki/Project-Overview)
+# Project Overview
+See [Project Overview](https://github.com/summerprogram2019/ecosoft/wiki/Project-Overview) page for more details.
 
 ## Introduction
 Neusoft has invested in our team, Ecosoft to produce a new innovative product. Through much thought and analysis of the current situations in China, Ecosoft decided to head down the path of creating an app which aims to reduce individual's carbon emissions through the use social and gamification means. This page includes links to specific sections of the software requirement specifications of the developed app by Ecosoft.
@@ -22,12 +24,16 @@ Statistics from activities completed by the user (e.g. step tracking) will be us
 
 Time will be the biggest limitation of this project. With only one development week, the initial prototype will have to be of limited complexity and functionality. Initially, CTrack will be developed as an android app, with the main demonstration features discussed above. In future phases, it is intended that the app would be compatible on IOS also, with more functionality to be implemented. Future functionality will include: more activities for the user to record (e.g. water/ electricity usage, public transport usage, recycle usage, etc.) and more plant rewards in the garden for the user to purchase.
 
-# [Use Cases](https://github.com/summerprogram2019/ecosoft/wiki/Use-cases)
+# Use Cases
+See [Use Cases](https://github.com/summerprogram2019/ecosoft/wiki/Use-cases) page.
 
-# [User Stories](https://github.com/summerprogram2019/ecosoft/wiki/User-Stories)
+## User Stories
+See [User Stories](https://github.com/summerprogram2019/ecosoft/wiki/User-Stories) page.
 
-# [Non functional Requirements](https://github.com/summerprogram2019/ecosoft/wiki/Non-functional-Requirements)
+# Non functional Requirements
+See [Non functional Requirements](https://github.com/summerprogram2019/ecosoft/wiki/Non-functional-Requirements) page.
 
-# [User Interface Prototype](https://github.com/summerprogram2019/ecosoft/wiki/User-Interface-Prototype)
+# User Interface Prototype
+See [User Interface Prototype](https://github.com/summerprogram2019/ecosoft/wiki/User-Interface-Prototype) page.
 
 
