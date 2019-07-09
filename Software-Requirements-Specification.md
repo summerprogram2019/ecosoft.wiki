@@ -1,5 +1,5 @@
 # Risk Status
-See [Risk Status](https://github.com/summerprogram2019/ecosoft/wiki/Risk-Management) page.
+See [Risk Management](https://github.com/summerprogram2019/ecosoft/wiki/Risk-Management) page.
 
 # SRS Review Summary
 See [SRS Review Summary](https://github.com/summerprogram2019/ecosoft/wiki/SRS-Review-Summary) page.
@@ -34,6 +34,6 @@ See [User Stories](https://github.com/summerprogram2019/ecosoft/wiki/User-Storie
 See [Non functional Requirements](https://github.com/summerprogram2019/ecosoft/wiki/Non-functional-Requirements) page.
 
 # User Interface Prototype
-See [User Interface Prototype](https://github.com/summerprogram2019/ecosoft/wiki/User-Interface-Prototype) page.
+See [UI Mock Ups](https://github.com/summerprogram2019/ecosoft/wiki/User-Interface-Prototype) page.
 
 
