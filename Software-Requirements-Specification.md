@@ -1,4 +1,5 @@
-# [Risk Status](https://github.com/summerprogram2019/ecosoft/wiki/Risk-Management)
+# Risk Status
+See [Risk Status](https://github.com/summerprogram2019/ecosoft/wiki/Risk-Management) page.
 
 # [SRS Review Summary](https://github.com/summerprogram2019/ecosoft/wiki/SRS-Review-Summary)
 
