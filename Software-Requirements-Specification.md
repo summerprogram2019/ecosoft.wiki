@@ -2,6 +2,8 @@
 
 # [SRS Review Summary](https://github.com/summerprogram2019/ecosoft/wiki/SRS-Review-Summary)
 
+# [Project Overview](https://github.com/summerprogram2019/ecosoft/wiki/Project-Overview)
+
 # Introduction
 Neusoft has invested in our team, Ecosoft to produce a new innovative product. Through much thought and analysis of the current situations in China, Ecosoft decided to head down the path of creating an app which aims to reduce individual's carbon emissions through the use social and gamification means. This page includes links to specific sections of the software requirement specifications of the developed app by Ecosoft.
 
@@ -18,8 +20,6 @@ The social side of the app allows users to connected with other users through ad
 Statistics from activities completed by the user (e.g. step tracking) will be used to calculate the user’s points and will be displayed to the user. These points are directly related the rewards in the app which are plants in a user’s garden. If a user has more points, then they are able to have beast garden.
 
 Time will be the biggest limitation of this project. With only one development week, the initial prototype will have to be of limited complexity and functionality. Initially, CTrack will be developed as an android app, with the main demonstration features discussed above. In future phases, it is intended that the app would be compatible on IOS also, with more functionality to be implemented. Future functionality will include: more activities for the user to record (e.g. water/ electricity usage, public transport usage, recycle usage, etc.) and more plant rewards in the garden for the user to purchase.
-
-# Glossary
 
 # [Use Cases](https://github.com/summerprogram2019/ecosoft/wiki/Use-cases)
 
