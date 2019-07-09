@@ -4,13 +4,13 @@
 
 # [Project Overview](https://github.com/summerprogram2019/ecosoft/wiki/Project-Overview)
 
-# Introduction
+## Introduction
 Neusoft has invested in our team, Ecosoft to produce a new innovative product. Through much thought and analysis of the current situations in China, Ecosoft decided to head down the path of creating an app which aims to reduce individual's carbon emissions through the use social and gamification means. This page includes links to specific sections of the software requirement specifications of the developed app by Ecosoft.
 
-# Goal
+## Goal
 The goal of Ecosoft's CTrack application is to help reduce the human impact on the environement. This is done through the use of tracking a user’s daily behaviour which directly impacts the environment. This tracking allows statistics to be displayed to the user, allowing them to directly know their impact on the environement. Using the idea of reward for activity completing and competing with friends on a leaderboard will be utilised to motivated users to do more to help the environment. In future phases, it is aimed that the app would have more activates for the user to track and more rewards to help motivate the user.
 
-# Scope
+## Scope
 There are three main functions that constitute the scope of CTrack's demonstration are: the statistics displayed by the activity of step tracking, the social side of the app with the leaderboard display and friend management, and the in-app rewards of a garden linked to user’s activity statistics.
 
 Step tracking is the main activity being demonstrated. This feature mainly includes the passive tracking of a user’s steps when they have their phone on them.
