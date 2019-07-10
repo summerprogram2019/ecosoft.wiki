@@ -1,8 +1,18 @@
-# Use cases  
-## Actor  
+# Actor and Stakeholder Table
+| Name of Actor | Stakeholder Classification | Description                                                                                                                                                                                                                                 |
+|---------------|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Student       | Public actor               | An end-user who plans on using CTrack to track their steps, because he wants to reduce the time spent in a car. The tracking statistics will inform this user about his positive contribution to the environment.                           |
+| Student       | Public actor               | An end-user who plans on using CTrack to compete with his friends. Since this user loves to be social, he will actively view the leader board to see how he ranks among his friends. He will also add friends on CTrack on a regrlar basis. |
 
-## Stakeholder  
+## UC1 - Wang Kin
+* It's lovely Wednesday morning, Wang wakes up and gets ready and is about to go to class.
+* Since DNUI is built on a mountain, the walk from Wang's dorm to his classroom at SOVO is quite the journey - 3km in fact.
+* Wang could be lazy and take a taxi or ride his electric segway to class. But no, being the environmentalist that he is, Wang decides to walk to SOVO, not only to keep fit but also to make a positive contribution to the environment.
+* Having passive tracking set up in CTrack, Wang simply turns on his phone and starts walking to SOVO. Passive tracking is a smart feature, such that when it is turned on, Wang does not need to open CTrack for the tracking to work.
+* After a strenuous 20 minutes of downhill walking, Wang Kin finally arrives at SOVO. After a quick break and taking a few deep breaths; Wang pull out his phone and opens up CTrack.
+* Since Wang is a regular user, he is already logged into the app and is directly taken to the home page. Wang then clicks on the 'Graph' icon which takes him to the Activities page.
+* Wang then clicks on the 'Step Tracking' button which takes him to the 'Step Tracking' page. Wang views his statistics and see that he has made a total of 2400 steps in the past hour and reduced his carbon emmison by 20 grams.
+* Please with his contribution, Wang clicks the drop down bar and selects 'Goals' which takes him to the 'Goals' page. Wang decides to set himself a goal of walking 100,000 steps by the end of the week.
+* As the week goes on, Wang checks CTrack daily to see the progress of his goal.
 
-## UC1  
-
-## UC2  
+## UC2 - Ben Dover
