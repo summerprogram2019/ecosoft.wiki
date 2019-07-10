@@ -1,4 +1,5 @@
 # Issues
+Problems that came up with the SRS itself:
 | # | Issue                                      |
 |---|--------------------------------------------|
 | 1 | Team members being sick                    |
