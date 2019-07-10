@@ -17,3 +17,5 @@
 
 ## Team Communication
 * GitHub: 
+* WeChat:
+* E-mail
