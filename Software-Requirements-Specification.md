@@ -34,6 +34,6 @@ See [User Stories](https://github.com/summerprogram2019/ecosoft/wiki/User-Storie
 See [Non functional Requirements](https://github.com/summerprogram2019/ecosoft/wiki/Non-functional-Requirements) page.
 
 # User Interface Prototype
-See [UI Mock Ups](https://github.com/summerprogram2019/ecosoft/wiki/User-Interface-Prototype) page.
+See [UI Mock Ups](https://github.com/summerprogram2019/ecosoft/wiki/UI-Mock-Ups) page.
 
 
