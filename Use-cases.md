@@ -18,4 +18,8 @@
 ## UC2 - Ben Dover
 * Ben is a active QUT student who loves socialising with his friends. One Friday morning, on his bus ride to uni, Ben opens up CTrack to view the environemental articles displayed on the home page.
 * Ben see from one of the articles that there will be a environemental expo tonight at QUT. Feeling quite interested, Ben decides to go to the expo.
+* At the expo, Ben meets some new friends and adds them as friends in CTrack from the 'Social' page. Ben also recieves some useful environmental tips about things to do which could have a positive impact on the environment. This motivates Ben to use CTrack more often to view environmental articles and track his activities.
+* As Ben's life goes on and he tracks his activities, he views his leaderboard on a daily basis from the 'Social' page to see how he is doing compared to his friends.
+* Ben also uses his activity points to grow trees and flowers in his garden.
+* As the app grows in functionality, Ben plans to use CTrack to compete in activities against his friends to see who can have the best positive impact on the environment. Furthermore, Ben plans to expand his garden to compare with his friends and flex who has the most luscious garden.
 
