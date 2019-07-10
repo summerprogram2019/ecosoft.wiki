@@ -16,3 +16,6 @@
 * As the week goes on, Wang checks CTrack daily to see the progress of his goal.
 
 ## UC2 - Ben Dover
+* Ben is a active QUT student who loves socialising with his friends. One Friday morning, on his bus ride to uni, Ben opens up CTrack to view the environemental articles displayed on the home page.
+* Ben see from one of the articles that there will be a environemental expo tonight at QUT. Feeling quite interested, Ben decides to go to the expo.
+
