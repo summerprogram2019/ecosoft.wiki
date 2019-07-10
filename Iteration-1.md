@@ -33,8 +33,7 @@
 ## 5. Meeting Summaries
 ## 6. Retrospective
 ### Process, Methods & Tools
-* Method  
-Brainstorming  
+* Method : Brainstorming  
 
 * Tools  
 Six Thinking Hats  
