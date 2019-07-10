@@ -1,6 +1,5 @@
 # Process methods and tools
-* Method  
-Brainstorming  
+* Method ：Brainstorming  
 
 * Tools  
 Six Thinking Hats  
