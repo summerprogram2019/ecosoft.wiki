@@ -27,23 +27,29 @@ See Issues in [SRS Review Summary](https://github.com/summerprogram2019/ecosoft/
 |Test|10|
 
 ## Screen shots
-
+See [User Interface Prototype](https://github.com/summerprogram2019/ecosoft/wiki/User-Interface-Prototype) page.
 
 # Documentation
 * [Software Requirements Specification](https://github.com/summerprogram2019/ecosoft/wiki/Software-Requirements-Specification)
 * [Software Design Specification](https://github.com/summerprogram2019/ecosoft/wiki/Software-Design-Specification)
 * [Test Plan](https://github.com/summerprogram2019/ecosoft/wiki/Test-Plan)
-* Team & Roles
-* User Manual
+* [Team & Roles](https://github.com/summerprogram2019/ecosoft/wiki/Test-Plan)
+* [User Manual](https://github.com/summerprogram2019/ecosoft/wiki/User-manual)
 
 # Meeting Summaries
-# Retrospective
-### Process, Methods & Tools
-* Method : Brainstorming  
+See [Meeting Summaries](https://github.com/summerprogram2019/ecosoft/wiki/Meeting-Summaries) page.
 
-* Tools  
-Six Thinking Hats  
-Mind Mapping  
-GitHub  
+# Retrospective
+| Keep                           | Try                                                  | Problem                          |
+|--------------------------------|------------------------------------------------------|----------------------------------|
+| Working well as a team         | Buirlding the actual app                             | Setting up porject structure     |
+| No conflict                    | Design what the app looks like                       | Distractions                     |
+| Everyone contributing          | Coding functionality                                 | Equal work load across the board |
+| Rate of progression            | Try the KAIZEN development process                   |                                  |
+| Team member roles              | Exploring the skills and talents of each individual  |                                  |
+| Communication between the team |                                                      |                                  
+
+### Process, Methods & Tools
+[Process methods and tools](https://github.com/summerprogram2019/ecosoft/wiki/Process-methods-and-tools) page.
 
 # Next Iteration Planning
