@@ -1,25 +1,46 @@
-Functional Tests [Template][ex1]
-This plan describes how you will test your system to determine that it meets the requirements outlined in the requirements specification.
+# Functional Tests
+## Step Tracking
+A key part of the app is step tracking. As the user walks around with the app running, their steps should be accurately tracked and displayed. Users should not be able to get steps easily by doing nothing, or through cheating methods such as shaking their phone.
 
-Once the tests are executed, the results should be captured on this page. You should indicate which tests have passed and which tests have failed with a comment about the suspected cause of the failure.
+|||
+|-|-|
+| **Sequence of Events** | Walking around properly registers steps |
+| **Success Criteria** | Step counter increases as the user moves around |
+| **Pre-Requisites** | User is logged in, app is running |
+| **Known Issues** | Step tracking may be too sensitive |
 
-Use Case Under Test
-Each feature, whether it is described as a use case, user story or in some other format, needs to be tested against the specified requirements.
+**Steps**
+1. Check current number of steps
+2. Walk around, carrying phone in pocket
+3. Check that the number of steps has increased
 
-Test Case One
-Multiple tests cases are required for each feature, to test it under different conditions.
 
-Summary
-Summarise the purpose of this test. What is the test trying to demonstrate?
+|||
+|-|-|
+| **Sequence of Events** | Keeping phone still does not increment steps |
+| **Success Criteria** | Step counter does not change |
+| **Pre-Requisites** | User is logged in, app is running |
+| **Known Issues** | Step tracking may be too sensitive |
 
-Test Script
-Provide a description of the steps involved in performing this test. This should include the data used to perform the test and the expected result.
+**Steps**
+1. Place phone in a stable location and do not move it
+2. Check current number of steps
+3. Wait several minutes
+4. Ensure that the number of steps has not changed
 
-Describe the action to be performed with the system.
-Indicate what test data (input) is required.
-Describe what should be the outcome of the action.
-Test Case Two
-...
+## Other Tests
+### Unit Testing
+For some backend classes, unit tests are written to ensure that developer changes do not break existing features.
+|||
+|-|-|
+| **Sequence of Events** | Unit Tests are executed after developers make code changes. |
+| **Success Criteria** | All unit tests pass |
+| **Known Issues** | Unit test coverage can be improved substantially |
 
-Next Use Case Under Test
-...
+### Continuous Integration
+For continuous integration, TravisCI is used to ensure that the build is stable independent of machine. This allows for greater reassurance, especially when making merge requests between branches.
+|||
+|-|-|
+| **Sequence of Events** | TravisCI automatically attempts a build when a merge request is made |
+| **Success Criteria** | TravisCI builds successfully |
+| **Known Issues** | |
