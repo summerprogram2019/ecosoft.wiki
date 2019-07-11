@@ -31,6 +31,7 @@ A key part of the app is step tracking. As the user walks around with the app ru
 ## Other Tests
 ### Unit Testing
 For some backend classes, unit tests are written to ensure that developer changes do not break existing features.
+
 |||
 |-|-|
 | **Sequence of Events** | Unit Tests are executed after developers make code changes. |
@@ -39,6 +40,7 @@ For some backend classes, unit tests are written to ensure that developer change
 
 ### Continuous Integration
 For continuous integration, TravisCI is used to ensure that the build is stable independent of machine. This allows for greater reassurance, especially when making merge requests between branches.
+
 |||
 |-|-|
 | **Sequence of Events** | TravisCI automatically attempts a build when a merge request is made |
