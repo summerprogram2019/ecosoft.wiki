@@ -40,6 +40,7 @@ For some backend classes, unit tests are written to ensure that developer change
 
 ### Continuous Integration
 For continuous integration, TravisCI is used to ensure that the build is stable independent of machine. This allows for greater reassurance, especially when making merge requests between branches.
+![Travis CI Example](https://github.com/summerprogram2019/ecosoft/blob/develop/wiki/img/thumbnail_image.png)
 
 |||
 |-|-|
