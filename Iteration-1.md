@@ -1,6 +1,6 @@
 # Iteration Goals
 * Design aesthetically pleasing UI for the app to create a seamless user experience. This was done is 3 stages, see [User Interface Prototype](https://github.com/summerprogram2019/ecosoft/wiki/User-Interface-Prototype) page.
-* Complete functionality listed in Scope of [Software Requirements Specification](https://github.com/summerprogram2019/ecosoft/wiki/Software-Requirements-Specification) and [Main Product Features & Capabilities](https://github.com/summerprogram2019/ecosoft/wiki/Software-Design-Specification) page.
+* Complete functionality listed in Scope of [Software Requirements Specification](https://github.com/summerprogram2019/ecosoft/wiki/Software-Requirements-Specification) and Main Product Features & Capabilities of [Software Design Specification](https://github.com/summerprogram2019/ecosoft/wiki/Software-Design-Specification) pages.
 
 # Team Roles
 |Allocation|	Role|	Description|
@@ -53,3 +53,9 @@ See [Meeting Summaries](https://github.com/summerprogram2019/ecosoft/wiki/Meetin
 [Process methods and tools](https://github.com/summerprogram2019/ecosoft/wiki/Process-methods-and-tools) page.
 
 # Next Iteration Planning
+For the next iteraction of CTrack, it is planned that the app will include more functionality. These will include:
+* More activity tracking, e.g. linking water, electricity and public transportation usage accounts if privacy permitts.
+* The option to expand one's garden with more in-app puchases from points calculated from activities.
+* THe option for users to have premium accounts which allows them to view better environmental articles, pay real buy to obtain high-tier garden plans, and have personalised tracking activities.
+
+It is also planned that CTrack would be further developed to be used by businesses so they can strive to reduce their environmental impact and become greener. This is a good way foward considering there is a large market for more environmentally friendly businesses in China (this will be later discusses in the business planning).
