@@ -9,13 +9,16 @@
 |Jesse|Icon designer,User interface|Usability expert who takes usability into consideration. Responsible for ensuring that usability decisions are not overlooked.Responsibility is design the icon.|
 |Tori|User documentation,Requirements analyst|Creates documentation for the users of the software system. Understanding and communication the system requirements. Identifies the stakeholders, eliciting requirements, establishing priorities and documenting progress.|
 ## Client
-* Teacher: 
-* Our team: 
-* Other teams: 
-* User: 
+* Teacher 
+* Our team 
+* Other teams 
+* User
 ## Team Values
+* Listen to each other
+* Support and encourage each other
+* Work hard, play hard
 
 ## Team Communication
-* GitHub: 
-* WeChat:
+* GitHub
+* WeChat
 * E-mail
