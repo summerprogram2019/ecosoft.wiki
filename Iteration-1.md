@@ -14,7 +14,8 @@
 
 # Task Management
 ## Issues
-See Issues in [SRS Review Summary](https://github.com/summerprogram2019/ecosoft/wiki/SRS-Review-Summary) page.
+* See Issues in [SRS Review Summary](https://github.com/summerprogram2019/ecosoft/wiki/SRS-Review-Summary) page.
+* See the [Development Pipeline](https://github.com/summerprogram2019/ecosoft/projects/1) page for a list of issues created as the project progresses.
 
 ## Total Estimation
 |Task|Hours|
@@ -50,7 +51,7 @@ See [Meeting Summaries](https://github.com/summerprogram2019/ecosoft/wiki/Meetin
 | Communication between the team |                                                      |                                  
 
 ### Process, Methods & Tools
-[Process methods and tools](https://github.com/summerprogram2019/ecosoft/wiki/Process-methods-and-tools) page.
+See [Process methods and tools](https://github.com/summerprogram2019/ecosoft/wiki/Process-methods-and-tools) page.
 
 # Next Iteration Planning
 For the next iteraction of CTrack, it is planned that the app will include more functionality. These will include:
