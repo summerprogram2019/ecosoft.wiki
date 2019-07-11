@@ -60,3 +60,5 @@ For the next iteraction of CTrack, it is planned that the app will include more 
 * THe option for users to have premium accounts which allows them to view better environmental articles, pay real buy to obtain high-tier garden plans, and have personalised tracking activities.
 
 It is also planned that CTrack would be further developed to be used by businesses so they can strive to reduce their environmental impact and become greener. This is a good way foward considering there is a large market for more environmentally friendly businesses in China (this will be later discusses in the business planning).
+
+Futhermore, due to time constraints stage 3 UI was unable to be implemented in every page of the app; hence it is aimed that for the next interation, the modern UI in stage 3 would be integrated throught the whole app to creating a better user experience.
