@@ -8,7 +8,6 @@
 ## Related Documentation
 * [Risk Management](https://github.com/summerprogram2019/ecosoft/wiki/Risk-Management)
 * [User manual](https://github.com/summerprogram2019/ecosoft/wiki/User-manual)
-* [SDS Review Summary](https://github.com/summerprogram2019/ecosoft/wiki/SDS-Review-Summary)
 
 # UML Modeling
 See the following pages:
