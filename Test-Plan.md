@@ -58,6 +58,18 @@ The Ecosoft app has a lot of individual screens and sections, which need to be e
 4. Press the Social button and check that the Social section is now displayed
 5. Press the Profile button and check that the Profile section is now displayed
 
+Certain screens have a back button.
+|||
+|-|-|
+| **Sequence of Events** | User presses the back button |
+| **Success Criteria** | User is transferred to the previous screen |
+| **Pre-Requisites** | User is logged in and currently in a screen with a back button |
+| **Known Issues** | Occasional visual artefacts in the navigation bar |
+
+**Steps**
+1. Enter a screen with a back button (eg. one of the activities pages)
+2. Press the back button in the top left corner of the screen
+
 ## Step Tracking
 A key part of the app is step tracking. As the user walks around with the app running, their steps should be accurately tracked and displayed. Users should not be able to get steps easily by doing nothing, or through cheating methods such as shaking their phone.
 
