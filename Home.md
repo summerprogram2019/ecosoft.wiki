@@ -9,8 +9,7 @@ Welcome to the Ecosoft wiki!
 # 2. Project Demo
 
 # 3. Team & Roles
-* [Team](https://github.com/summerprogram2019/Project-Template/wiki/Team)
-* [Team Roles](https://github.com/summerprogram2019/Project-Template/wiki/Team-Roles)
+* [Team & Roles](https://github.com/summerprogram2019/ecosoft/wiki/Team-&-Roles)
 
 # 4. Project Evaluation
 
