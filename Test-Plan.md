@@ -46,4 +46,4 @@ For continuous integration, TravisCI is used to ensure that the build is stable 
 |-|-|
 | **Sequence of Events** | TravisCI automatically attempts a build when a merge request is made |
 | **Success Criteria** | TravisCI builds successfully |
-| **Known Issues** | |
+| **Known Issues** | Long set up and running time, integration doesn't run as well as expected|
