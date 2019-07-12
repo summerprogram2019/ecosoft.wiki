@@ -58,7 +58,8 @@ The Ecosoft app has a lot of individual screens and sections, which need to be e
 4. Press the Social button and check that the Social section is now displayed
 5. Press the Profile button and check that the Profile section is now displayed
 
-Certain screens have a back button.
+Certain screens have a back button. On these screens, pressing the back button should return the user to the previous section.
+
 |||
 |-|-|
 | **Sequence of Events** | User presses the back button |
