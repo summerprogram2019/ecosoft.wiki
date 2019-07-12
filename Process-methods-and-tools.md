@@ -14,5 +14,6 @@
 ## Tools:
 * Github for initial class and database design
 * Android Studio for class code
-* mySQL database for creating data and queries, and hosted on private sever
+* mySQL relational database for long-term data storage, hosted on a private server
+* HeidiSQL for testing and developing the database structure
 
